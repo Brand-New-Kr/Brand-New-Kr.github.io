@@ -92,7 +92,7 @@ nav_order: 1
 <h2>Professional Experience</h2>
 <ul>
   <li><strong>Postdoctoral Researcher</strong>, Eawag, Swiss Federal Institute of Aquatic Science and Technology, Aug. 2026–Present<br>(Advisors: Prof. Thomas Hofstetter, Prof. Kathrin Fenner, Prof. Michael Sander)</li>
-  <li><strong>Postdoctoral Researcher</strong>, KAIST, Mar–Jul 2026 (Advisor: Prof. Jaewook Myung)</li>
+  <li><strong>Postdoctoral Researcher</strong>, Institute of Applied Sciences, KAIST, Mar–Jul 2026 (Advisor: Prof. Jaewook Myung)</li>
   <li><strong>Visiting Ph.D. Researcher</strong>, University of Vienna, Austria, Nov–Dec 2025 (Advisor: Prof. Michael Zumstein)</li>
   <li><strong>Visiting Ph.D. Researcher</strong>, Woods Hole Oceanographic Institution, USA, Jan–Feb 2024 (Advisor: Dr. Collin Ward)</li>
   <li><strong>Visiting Ph.D. Researcher</strong>, Polytechnique Montréal, Canada, Sep–Dec 2022 (Advisor: Prof. Clara Santato)</li>

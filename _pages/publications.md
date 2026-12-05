@@ -65,7 +65,15 @@ nav_order: 3
   <span class="num"></span>
   <div>
     <div class="au"><span class="me">S. Choe</span>*, J. Kim, H. Moon, Y. Kim, J. Choi, S. Lee, J. Myung*</div>
-    <div class="ti">Genome-resolved functional reorganization accompanies polymer-specific biodegradation of biodegradable plastics across a soil–river transition. <span class="note">In preparation.</span></div>
+    <div class="ti">Plastic biodegradation and microbial functional reorganization across a soil–river transition. <span class="note">In preparation.</span></div>
+  </div>
+</li>
+
+<li>
+  <span class="num"></span>
+  <div>
+    <div class="au"><span class="me">S. Choe</span>, K. Fenner, T.B. Hofstetter, M. Sander</div>
+    <div class="ti">From chemical knowledge to molecular predictions of enzymatic depolymerization: carboxymethyl cellulose as a case study. <span class="note">In preparation.</span></div>
   </div>
 </li>
 </ol>
@@ -87,7 +95,7 @@ nav_order: 3
   <div>
     <div class="au"><span class="me">S. Choe</span>†, H. Choi†, H. Moon, W. Shin, S. Park, H. Park, J. Lee, S. Yoon, K. Konstantinidis, C. Lee*, J. Myung*</div>
     <div class="ti">Divergent anaerobic fates of biodegradable plastics in landfill leachate.</div>
-    <div class="so"><em>Nat. Commun.</em>, in press (2026). <a class="doi" href="https://doi.org/10.1038/s41467-026-78850-w">DOI</a></div>
+    <div class="so"><em>Nat. Commun.</em>, 17, 11802 (2026). <a class="doi" href="https://doi.org/10.1038/s41467-026-78850-w">DOI</a></div>
   </div>
 </li>
 
